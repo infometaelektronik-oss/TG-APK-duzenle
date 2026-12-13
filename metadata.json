@@ -1,0 +1,6 @@
+{
+  "name": "APK Çözücü",
+  "description": "Tablet üzerinde APK dosyalarını apktool ile çözen, GitHub deposuna yükleyen, geri çekip yeniden derleyen ve imzalayan Android aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

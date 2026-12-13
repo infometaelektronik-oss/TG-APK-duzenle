@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">APK Çözücü</string>
+    <string name="subtitle_workbench">Apktool 3.0.3 • GitHub Senkron • İmzalama</string>
+    <string name="action_decode_apk">APK Seç ve Çöz</string>
+    <string name="action_upload_github">GitHub\'a Yükle</string>
+    <string name="action_pull_github">GitHub\'dan Çek</string>
+    <string name="action_build_sign">Derle ve İmzala</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="action_projects">Projeler</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="action_retry_failed">Başarısızları Yeniden Dene</string>
+    <string name="action_cancel">İptal Et</string>
+    <string name="action_github_login">GitHub ile giriş yap</string>
+    <string name="action_github_logout">Çıkış Yap</string>
+    <string name="action_grant_storage">Tüm Dosyalara Erişim İzni Ver</string>
+    <string name="status_idle">Hazır. Başlamak için bir APK seçin veya mevcut projeyi kullanın.</string>
+    <string name="notification_channel_name">APK ve GitHub İşlemleri</string>
+    <string name="notification_channel_desc">APK çözme, derleme, imzalama ve GitHub senkronizasyon ilerlemesini gösterir.</string>
+</resources>
